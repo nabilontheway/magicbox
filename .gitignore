@@ -20,3 +20,44 @@ rad.json
 *.flf
 #Test results file
 TestResults.xml
+
+#Cmake
+CmakeLists.txt.user
+CMakeCache.txt
+CMakeFiles/
+cmake_install.cmake
+CMakeLists.txt.user
+CTestTestfile.cmake
+Makefile
+
+#Visual Studio Code
+.vscode/
+.history/
+*.code-workspace
+#Visual Studio
+.vs/
+*.sln
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+
+# General build artefacts
+build/
+**/build/
+dist/
+**/dist/
+out/
+**/out/
+*.o
+*.obj
+*.pyc
+*.pyo
+*.class
+*.dll
+*.exe
+*.so
+*.dylib
+*.a
+*.lib
+*~
